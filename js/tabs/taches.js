@@ -139,6 +139,7 @@ export function prochaineFois(rec, d) {
   if (rec === 'jour') return addDays(d, 1);
   if (rec === 'ouvres') { let n = addDays(d, 1); while ([0, 6].includes(parseD(n).getDay())) n = addDays(n, 1); return n; }
   if (rec === 'hebdo') return addDays(d, 7);
+  if (rec === '3sem') return addDays(d, 21);
   return addMonths(d, 1);
 }
 /* Reprogrammer une tâche à une date (pour une étape calée sur son projet, on décale son écart) */
